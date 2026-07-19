@@ -17,7 +17,7 @@
 
 ## Overview
 
-Loglytics is a SaaS that streams server logs in real time, runs root-cause analysis with LLMs, and returns actionable fixes in plain English — cutting debugging from hours of reading cryptic logs to seconds.
+Loglytics is a SaaS that streams server logs in real time, runs root-cause analysis with LLMs, and returns actionable fixes in plain English: cutting debugging from hours of reading cryptic logs to seconds.
 
 ## Preview
 
