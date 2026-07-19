@@ -1,13 +1,4 @@
-﻿# Loglytics
-
-**AI observability SaaS** — turn noisy server logs into clear root-cause analysis and actionable fixes.
-
-[![Live](https://img.shields.io/badge/Live-loglytics.tech-111111?style=flat-square)](https://www.loglytics.tech/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-shmrayan.me-0A66C2?style=flat-square)](https://shmrayan.me)
-
-> Source code is **private** for business reasons. This repo is a public product showcase.
-
-<p align="center">
+﻿<p align="center">
   <img src="assets/logo.svg" alt="Loglytics logo" width="72" />
 </p>
 
